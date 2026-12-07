@@ -2,7 +2,7 @@
 
 | **Name: KIRAN KUMAR V |  | **Reg. No.: 26018171 |  |
 |---|---|---|---|
-| **Date:17-11-2026** | | **Batch / Section: 26ODJ121 | |
+| **Date:16-09-2026** | | **Batch / Section: 26ODJ121 | |
 
 ---
 
